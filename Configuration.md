@@ -1,4 +1,6 @@
 # config.yml
+Genius configuration reference
+
 <details>
 
 <summary>Default config.yml</summary>
