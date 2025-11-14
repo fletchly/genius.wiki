@@ -1,5 +1,6 @@
-# config.yml
 Genius configuration reference
+
+# config.yml
 
 <details>
 
