@@ -79,7 +79,7 @@ The name of the model to use for response generation. If you are using Ollama cl
 - **Default:** `deepseek-v3.1:671b`
 
 ### `ollama.temperature`*
-ontrols how random or deterministic Genius's output is. Lower values make responses more predictable and precise, while higher values make them more creative and varied.
+Controls how random or deterministic Genius's output is. Lower values make responses more predictable and precise, while higher values make them more creative and varied.
 - **Type:** `number`
 - **Default:** `0.5`
 
