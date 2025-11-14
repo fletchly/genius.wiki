@@ -78,27 +78,22 @@ The name of the model to use for response generation. If you are using Ollama cl
 - **Type:** `string`
 - **Default:** `deepseek-v3.1:671b`
 
-### `ollama.temperature`
+### `ollama.temperature`*
 ontrols how random or deterministic Genius's output is. Lower values make responses more predictable and precise, while higher values make them more creative and varied.
 - **Type:** `number`
 - **Default:** `0.5`
 
-### `ollama.topK`
+### `ollama.topK`*
 Top-K sampling limits the model’s next-token choices to the K most likely options, filtering out all others. This reduces randomness while still allowing some creativity compared to always picking the single most probable token.
 - **Type:** `integer`
 - **Default:** `40`
 
-### `ollama.topP`
+### `ollama.topP`*
 Top-P controls how many likely tokens the model considers when generating text. Lower values make output more focused and predictable, while higher values allow more randomness and creativity.
 - **Type:** `number`
 - **Default:** `0.85`
 
-### `ollama.numPredict`
+### `ollama.numPredict`*
 The number of predictions (max output tokens) controls how much text the model is allowed to generate. A lower limit keeps responses short and concise, while a higher limit allows longer, more detailed answers.
 - **Type:** `integer`
 - **Default:** `400`
-
-### `ollama.path`
-
-- **Type:**
-- **Default:**
